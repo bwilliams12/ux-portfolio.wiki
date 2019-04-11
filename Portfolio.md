@@ -30,12 +30,14 @@ Explain your Design Discovery.
 
 Why does it look like this?
 
-What is your brand identity?
-type, color, etc.
-Do not Design by Google searches?
-Projects??
+- What is your brand identity?
+- type, color, etc.
+- Do not Design by Google searches?
+
+# Projects??
+
 What projects will be shown? How is it UX?
 
-Project A
-Project B
-etc.
+- Project A
+- Project B
+- etc.
