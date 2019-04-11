@@ -1,30 +1,41 @@
-## Overview
-What is this, why does it exist, what are the goals
+# Overview
+# Sheets
 
-## Definition : ???
+Each Project should at minimum contain these items:
 
-- be consistent
-- be clear
-- have expectations
+- Meta Data
+- Project Summary
+- Project Deliverables
 
-## Discovery : ???
+# Definition
 
-- site
-- experience map
-- interviews
+What is this? Why does it exist? Goals? Who are you? Bio content?
+
+- Be consistent
+- Be clear
+- Have Expectations
+- Meta data
+
+# Discovery
+
+Explain your Design Discovery.
+
+- Site?
+- Experience Map?
+- Interviews?
 - testing, research?
+- Project Summary
 
-## Design : ???
+# Design
 
-- what is your brand identity?
-- type color ect
-- dont design by google 
+Why does it look like this?
 
-## Projects : ???
+What is your brand identity?
+type, color, etc.
+Do not Design by Google searches?
+Projects??
+What projects will be shown? How is it UX?
 
-- VCD website
-- Invision Website
-- App page
-- Manzanar
-- Logos
-- book cover
+Project A
+Project B
+etc.
