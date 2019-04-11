@@ -3,7 +3,7 @@
 - 300 word bio
 - 150 word bio
 
-Erin Williams is a senior Visual Communications and Design (VCD) Major at Eastern Washington University (EWU). She is also an assistant Graphic Designer in the Career Center at EWU and has been employed by EWU for just over a year. She specializes in logo deign, branding, and UX design. She uses her problem solving skills and quick thinking to craft creative solutions to her clients problems. Erin Williams is also the founder and CEO of The Queerest Co. a business geared towards helping and supporting local LGBTQ+ youth through the selling of different products and collecting donations for local LGBTQ+ homeless shelters. She is passionate about using her design to not only fix problems within a system but also to help the community around her. She is motivated to create the best work possible in order to create awesome design solutions. 
+Erin Williams is a Visual Communications and Design major at Eastern Washington University. She is also an assistant Graphic Designer in the Career Center at EWU and has worked for EWU for over a year. She specializes in logo deign, branding, and UX design. She uses her problem solving skills and quick thinking to craft solutions. Erin Williams is also the founder and CEO of The Queerest Co. It is a business geared towards helping and supporting local LGBTQ+ youth . She is passionate about using her design to help the community around her. She creates awesome design solutions through her constant motivation for art. 
 
 - 75 word bio
 - Elevator pitch
