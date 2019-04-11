@@ -20,7 +20,7 @@ What is this, why does it exist, what are the goals
 - type color ect
 - dont design by google 
 
-## Projects : ?? 
+## Projects : ???
 
 - VCD website
 - Invision Website
